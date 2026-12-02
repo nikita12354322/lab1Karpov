@@ -1,0 +1,12 @@
+/build/
+/__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+*.mp4
+*.mkv
+slurm-*.out
+/bench_*.out
+/bench_*.err
+/test_*.out
+/test_*.err

@@ -1,0 +1,153 @@
+=== MPI PERFORMANCE BENCHMARK ===
+n06p048
+PROCESSES=1 REPEAT=1
+--- C + MPI ---
+[n06p048:95476] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=1 STEPS=100000000 SECONDS=2.56688591 MEAN=0.00028010 VAR=1.00004334 ACCEPT=0.63126128
+--- Python + MPI ---
+[n06p048:95525] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=1 STEPS=100000000 SECONDS=53.51408012 MEAN=0.00011385 VAR=0.99989907 ACCEPT=0.63126016
+PROCESSES=1 REPEAT=2
+--- C + MPI ---
+[n06p048:95688] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=1 STEPS=100000000 SECONDS=2.44703085 MEAN=0.00028010 VAR=1.00004334 ACCEPT=0.63126128
+--- Python + MPI ---
+[n06p048:95704] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=1 STEPS=100000000 SECONDS=54.88485781 MEAN=0.00011385 VAR=0.99989907 ACCEPT=0.63126016
+PROCESSES=1 REPEAT=3
+--- C + MPI ---
+[n06p048:95925] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=1 STEPS=100000000 SECONDS=2.44817034 MEAN=0.00028010 VAR=1.00004334 ACCEPT=0.63126128
+--- Python + MPI ---
+[n06p048:95941] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=1 STEPS=100000000 SECONDS=53.48312702 MEAN=0.00011385 VAR=0.99989907 ACCEPT=0.63126016
+PROCESSES=2 REPEAT=1
+--- C + MPI ---
+[n06p048:96139] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96140] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=2 STEPS=100000000 SECONDS=1.45893532 MEAN=0.00016769 VAR=1.00000220 ACCEPT=0.63122639
+--- Python + MPI ---
+[n06p048:96167] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96166] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=2 STEPS=100000000 SECONDS=40.71662443 MEAN=0.00005497 VAR=0.99978977 ACCEPT=0.63125981
+PROCESSES=2 REPEAT=2
+--- C + MPI ---
+[n06p048:96329] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96328] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=2 STEPS=100000000 SECONDS=1.44841956 MEAN=0.00016769 VAR=1.00000220 ACCEPT=0.63122639
+--- Python + MPI ---
+[n06p048:96353] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96354] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=2 STEPS=100000000 SECONDS=29.12302957 MEAN=0.00005497 VAR=0.99978977 ACCEPT=0.63125981
+PROCESSES=2 REPEAT=3
+--- C + MPI ---
+[n06p048:96473] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96474] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=2 STEPS=100000000 SECONDS=1.46567417 MEAN=0.00016769 VAR=1.00000220 ACCEPT=0.63122639
+--- Python + MPI ---
+[n06p048:96499] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96500] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=2 STEPS=100000000 SECONDS=40.01478584 MEAN=0.00005497 VAR=0.99978977 ACCEPT=0.63125981
+PROCESSES=4 REPEAT=1
+--- C + MPI ---
+[n06p048:96662] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96664] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96663] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96661] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=4 STEPS=100000000 SECONDS=0.65092500 MEAN=-0.00010618 VAR=1.00023870 ACCEPT=0.63124616
+--- Python + MPI ---
+[n06p048:96707] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96708] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96709] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96706] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=4 STEPS=100000000 SECONDS=14.17699377 MEAN=-0.00003795 VAR=1.00011632 ACCEPT=0.63122909
+PROCESSES=4 REPEAT=2
+--- C + MPI ---
+[n06p048:96804] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96802] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96803] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96801] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=4 STEPS=100000000 SECONDS=0.64793382 MEAN=-0.00010618 VAR=1.00023870 ACCEPT=0.63124616
+--- Python + MPI ---
+[n06p048:96848] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96847] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96850] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96849] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=4 STEPS=100000000 SECONDS=14.16096515 MEAN=-0.00003795 VAR=1.00011632 ACCEPT=0.63122909
+PROCESSES=4 REPEAT=3
+--- C + MPI ---
+[n06p048:96941] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96942] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96944] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96943] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=4 STEPS=100000000 SECONDS=0.64664716 MEAN=-0.00010618 VAR=1.00023870 ACCEPT=0.63124616
+--- Python + MPI ---
+[n06p048:96986] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96988] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96989] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:96987] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=4 STEPS=100000000 SECONDS=14.73077356 MEAN=-0.00003795 VAR=1.00011632 ACCEPT=0.63122909
+PROCESSES=8 REPEAT=1
+--- C + MPI ---
+[n06p048:97086] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97085] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97091] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97088] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97089] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97090] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97087] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97095] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=8 STEPS=100000000 SECONDS=0.33137867 MEAN=-0.00038361 VAR=1.00005917 ACCEPT=0.63122258
+--- Python + MPI ---
+[n06p048:97173] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97175] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97174] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97176] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97170] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97172] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97171] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97177] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=8 STEPS=100000000 SECONDS=7.40470031 MEAN=0.00014782 VAR=1.00005258 ACCEPT=0.63119540
+PROCESSES=8 REPEAT=2
+--- C + MPI ---
+[n06p048:97306] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97308] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97305] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97307] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97309] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97304] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97310] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97311] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=8 STEPS=100000000 SECONDS=0.33255748 MEAN=-0.00038361 VAR=1.00005917 ACCEPT=0.63122258
+--- Python + MPI ---
+[n06p048:97389] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97391] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97393] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97395] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97392] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97390] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97396] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97394] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=8 STEPS=100000000 SECONDS=7.55746126 MEAN=0.00014782 VAR=1.00005258 ACCEPT=0.63119540
+PROCESSES=8 REPEAT=3
+--- C + MPI ---
+[n06p048:97527] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97525] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97526] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97522] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97523] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97524] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97528] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97532] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=c_mpi WORKERS=8 STEPS=100000000 SECONDS=0.33189537 MEAN=-0.00038361 VAR=1.00005917 ACCEPT=0.63122258
+--- Python + MPI ---
+[n06p048:97613] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97614] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97608] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97611] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97612] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97610] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97609] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+[n06p048:97615] mca_base_component_repository_open: unable to open mca_btl_openib: libosmcomp.so.3: cannot open shared object file: No such file or directory (ignored)
+METHOD=python_mpi WORKERS=8 STEPS=100000000 SECONDS=7.86170586 MEAN=0.00014782 VAR=1.00005258 ACCEPT=0.63119540
+=== MPI BENCHMARK FINISHED ===
